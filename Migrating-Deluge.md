@@ -1,6 +1,8 @@
 On this page, I'll explain the process of migrating Deluge from one system to another.
 This process is helpful if you are moving between seedboxes, personal servers, or if you simply want to restructure your file system without triggering a massive re-download of your active torrents.
 
+Before beginning, it is assumed that the version of Deluge running on the new server is the same as that running on the old server. This might not be necessary - i.e. configuration files or state files are compatible between certain versions - but as of now the steps in this tutorial have not been conducted tested through the use case where one is migrating between versions.
+
 The tutorial follows these steps:
 
 1. Archiving your Old Server's Deluge State
