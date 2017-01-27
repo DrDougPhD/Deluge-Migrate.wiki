@@ -25,6 +25,12 @@ Let's assume they are stored in '/home/user/.config/deluge/'.
     root@oldserver:~# cd /home/user/.config/deluge/
     root@oldserver:/home/user/.config/deluge/# tar cvvzf deluge-state-files.bak.tar.gz ./
 
+### Step 2: Transferring the Deluge State to your New Server
+
+### Step 3: Porting your Configuration to your New Server
+
+In order for Deluge to work the same way as it did on your old server, you will need to port your previous configuration onto the new server's factory-default configuration files. This is useful if, for instance, you use a thin client on a different computer and do not want to mess around with changing passwords.
+
 
 ## Directory Restructuring
 
