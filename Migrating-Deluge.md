@@ -7,6 +7,4 @@ Work in progress.
 
 ## Directory Restructuring
 
-#### (optional)
-
 Work in progress.
