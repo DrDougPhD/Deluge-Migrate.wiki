@@ -58,7 +58,7 @@ On your old server, let's assume that you were running Deluge under the user 'bo
 
 In this case, your core.conf file should look something like this: **NOTE**: verify below.
 
-    # .config/deluge/core.conf file
+    *# .config/deluge/core.conf file*
     {
       "file": 1,
       "format": 1
