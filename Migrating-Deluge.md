@@ -33,11 +33,12 @@ Let's assume they are stored in '/home/user/.config/deluge/'.
 
 In order for Deluge to work the same way as it did on your old server, you will need to port your previous configuration onto the new server's factory-default configuration files. This is useful if, for instance, you use a thin client on a different computer and do not want to mess around with changing passwords.
 
-| Configuration file | Modification required |
-|--------------------|-----------------------|
-| auth               | To Test               |
-| core.conf          | Yes                   |
-| labels.conf        | No                    |
+| Configuration file | Modification required | Comment                 |
+|--------------------|-----------------------|-------------------------|
+| auth               | To Test               | Contains passwords for remote clients to connect to daemon |
+| core.conf          | Yes                   | Download directories, torrent file copy directories, plugin directories, etc. |
+| labels.conf        | No                    | |
+| web.conf           | No                    | |
 
 #### core.conf
 
