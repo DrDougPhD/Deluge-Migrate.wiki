@@ -39,6 +39,7 @@ In order for Deluge to work the same way as it did on your old server, you will 
 | core.conf          | Yes                   | Download directories, torrent file copy directories, plugin directories, etc. |
 | labels.conf        | No                    | |
 | web.conf           | No                    | |
+| autoadd.conf | Yes ||
 
 #### core.conf
 
