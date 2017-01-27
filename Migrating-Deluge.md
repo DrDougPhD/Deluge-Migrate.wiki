@@ -33,6 +33,52 @@ Let's assume they are stored in '/home/user/.config/deluge/'.
 
 In order for Deluge to work the same way as it did on your old server, you will need to port your previous configuration onto the new server's factory-default configuration files. This is useful if, for instance, you use a thin client on a different computer and do not want to mess around with changing passwords.
 
+| Configuration file | Modification required |
+|--------------------|-----------------------|
+| auth               | To Test               |
+| core.conf          | Yes                   |
+| labels.conf        | No                    |
+
+#### core.conf
+
+If you performed a directory restructuring - e.g. you renamed some directories, categorized the files in your behemoth Downloads folder into directories like 'TV', 'Music', 'Movies', etc. - then you'll need to modify the following parameters in your core.conf file:
+
+* download_location
+* move_completed_path
+* torrentfiles_location
+* autoadd_location
+* plugin_location
+
+On your old server, let's assume that you were running Deluge under the user 'bob'. Further, let's also assume that you configured Deluge to do the following:
+
+* Files to be downloaded from an added torrent were initially stored in '/home/bob/Downloads/in_progress'.
+* When a torrent was complete, its corresponding files were moved to '/home/bob/Downloads/complete'.
+* If you downloaded or moved a .torrent file to '/home/bob/Downloads', then Deluge would automatically add that .torrent file to its download queue.
+* Once added, .torrent files were archived in '/home/bob/Downloads/torrent_files'.
+
+In this case, your core.conf file should look something like this: **NOTE**: verify below.
+
+    {
+      "file": 1,
+      "format": 1
+    }{
+      ...
+      "download_location": "/home/bob/Downloads/in_progress",
+      ...
+      "copy_torrent_file": true,
+      "del_copy_torrent_file": false,
+      "torrentfiles_location": "/home/bob/Downloads/torrent_files",
+      ...
+      "move_completed": true,
+      "move_completed_path": "/home/bob/Downloads/complete",
+      ...
+      "add_paused": true,
+      "autoadd_location": "/home/bob/Downloads",
+      ...
+      "plugins_location": "/home/bob/.config/deluge/plugins",
+      ...
+    }
+      
 
 ## Directory Restructuring
 
