@@ -5,11 +5,15 @@ Before beginning, it is assumed that the version of Deluge running on the new se
 
 The tutorial follows these steps:
 
-1. Archiving your Old Server's Deluge State
+# 1. Archiving your Old Server's Deluge State
 
 The first thing you want to do is to log into your old server's Deluge instance, and pause all of your torrents.
 This is an important safety measure in case this process messes up.
 If you do not, you might face your downloaded files being overwritten from the beginning, and that's no bueno.
+
+The second thing is to make the copied files read-only.
+This is another safety measure to prevent overwriting of files.
+If something goes wrong and Deluge tries to overwrite your files, the file system will put a stop to it.
 
 ## Migration from Old Server to New Server
 
